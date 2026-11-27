@@ -3,7 +3,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Tashkent-Uzbekistan-1f6feb?style=flat-square" />
-  <img src="https://komarev.com/ghpvc/?username=abuuw118&style=flat-square&color=grey&label=profile+views" />
+  <img src="https://komarev.com/ghpvc/?username=dev-a-uz&style=flat-square&color=grey&label=profile+views" />
 </p>
 
 ---
